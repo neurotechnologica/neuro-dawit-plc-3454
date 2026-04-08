@@ -1,0 +1,278 @@
+{
+  "meta": {
+    "businessName": "Chef Chen Sushi",
+    "phone": "087 470 0374",
+    "email": "fitihanegest2004@gmail.com",
+    "address": "2nd Floor, The Point Mall, 76 Regent Road, Sea Point, Cape Town 8005",
+    "tradeType": "restaurant"
+  },
+  "branding": {
+    "trade": "restaurant",
+    "primaryColor": "#DC2626",
+    "accentColor": "#F97316",
+    "logoUrl": null,
+    "heroImageUrl": null,
+    "ownerName": "[Owner Name]",
+    "ownerPhotoUrl": null,
+    "ownerStory": null
+  },
+  "header": {
+    "logoUrl": "/logo.png",
+    "navLinks": [
+      {
+        "label": "Services",
+        "href": "#services"
+      },
+      {
+        "label": "About",
+        "href": "#about"
+      },
+      {
+        "label": "Reviews",
+        "href": "#reviews"
+      },
+      {
+        "label": "Contact",
+        "href": "#booking"
+      }
+    ]
+  },
+  "hero": {
+    "headline": "Sea Point, Cape Town's Trusted sushi — Call Today",
+    "subheadline": "Licensed, insured. We answer every call.",
+    "ctaText": "Call Now",
+    "ctaLink": "tel:0874700374",
+    "backgroundImage": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200",
+    "phoneCtaText": "Call 087 470 0374"
+  },
+  "emergencyBanner": {
+    "enabled": false,
+    "message": "Available Now — Emergency calls answered in under 2 minutes."
+  },
+  "reviews": {
+    "aggregateRating": 4.8,
+    "totalCount": 5,
+    "items": [
+      {
+        "name": "Guest Reviews",
+        "rating": 5,
+        "text": "The Rainbow Reloaded is absolutely incredible — fresh, beautifully presented and so flavourful.",
+        "date": "2025-01-15"
+      },
+      {
+        "name": "Google Review",
+        "rating": 5,
+        "text": "Best sushi in Cape Town, hands down. The Salmon Rainbow Reloaded is a must-try.",
+        "date": "2025-01-15"
+      },
+      {
+        "name": "Google Review",
+        "rating": 5,
+        "text": "We ordered the platter for 2 and it was MASSIVE and so fresh.",
+        "date": "2025-01-15"
+      },
+      {
+        "name": "Google Review",
+        "rating": 5,
+        "text": "Chef Chen never disappoints! Been coming here for years.",
+        "date": "2025-01-15"
+      },
+      {
+        "name": "Google Review",
+        "rating": 5,
+        "text": "Fantastic sushi at really reasonable prices.",
+        "date": "2025-01-15"
+      }
+    ]
+  },
+  "services": [
+    {
+      "name": "sushi",
+      "description": "Professional sushi services",
+      "icon": "utensils",
+      "ctaText": "Book Now"
+    },
+    {
+      "name": "catering",
+      "description": "Professional catering services",
+      "icon": "utensils",
+      "ctaText": "Book Now"
+    }
+  ],
+  "differentiators": {
+    "heading": "Why Choose Chef Chen Sushi",
+    "subheading": "Trusted by Sea Point, Cape Town homeowners",
+    "items": [
+      {
+        "icon": "shield-halved",
+        "title": "Licensed & Insured",
+        "description": "Fully licensed and insured."
+      },
+      {
+        "icon": "clock",
+        "title": "Same-Day Service",
+        "description": "We show up when you need us."
+      },
+      {
+        "icon": "dollar-sign",
+        "title": "Upfront Pricing",
+        "description": "No surprises."
+      },
+      {
+        "icon": "award",
+        "title": "Satisfaction Guaranteed",
+        "description": "We stand behind every job."
+      }
+    ]
+  },
+  "about": {
+    "story": "[Owner Name] founded Chef Chen Sushi to deliver honest, reliable restaurant service to Sea Point, Cape Town.",
+    "teamImage": "https://images.unsplash.com/photo-1540569014015-19a7be504e3a?w=600",
+    "yearsInBusiness": 10,
+    "certifications": [
+      "Licensed",
+      "Insured",
+      "Bonded"
+    ],
+    "ctaText": "Book a Service"
+  },
+  "gallery": [
+    {
+      "src": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=400",
+      "alt": "Work sample",
+      "isPlaceholder": true
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=400",
+      "alt": "Project",
+      "isPlaceholder": true
+    }
+  ],
+  "serviceArea": {
+    "heading": "We Serve Sea Point, Cape Town and Surrounding Areas",
+    "description": "Chef Chen Sushi proudly serves Sea Point, Cape Town.",
+    "center": {
+      "lat": 0,
+      "lng": 0
+    },
+    "zoom": 10,
+    "polygon": [],
+    "locations": [
+      {
+        "name": "Sea Point, Cape Town",
+        "slug": "sea-point-cape-town",
+        "description": "restaurant services in Sea Point, Cape Town",
+        "coords": {
+          "lat": 0,
+          "lng": 0
+        }
+      }
+    ]
+  },
+  "booking": {
+    "heading": "Book Chef Chen Sushi",
+    "fields": {
+      "name": "Your Name",
+      "phone": "Phone Number",
+      "email": "Email Address",
+      "service": "Service Needed",
+      "preferredDate": "Preferred Date",
+      "message": "Describe Your Issue"
+    },
+    "submitText": "Request a Quote",
+    "confirmationMessage": "Thank you! Chef Chen Sushi will contact you within 1 hour.",
+    "errorMessage": "Something went wrong. Please call us directly."
+  },
+  "faq": [
+    {
+      "question": "Is Chef Chen Sushi licensed?",
+      "answer": "Yes, fully licensed and insured."
+    },
+    {
+      "question": "Free estimates?",
+      "answer": "Yes."
+    },
+    {
+      "question": "Areas served?",
+      "answer": "We serve Sea Point, Cape Town."
+    },
+    {
+      "question": "Emergency service?",
+      "answer": "Call for availability."
+    }
+  ],
+  "maintenancePlans": {
+    "enabled": false,
+    "heading": "Maintenance Plans",
+    "plans": [
+      {
+        "name": "Basic",
+        "price": "$99/yr",
+        "billingPeriod": "annually",
+        "features": [
+          "Annual inspection",
+          "Priority scheduling"
+        ],
+        "ctaText": "Get Started"
+      },
+      {
+        "name": "Family",
+        "price": "$179/yr",
+        "billingPeriod": "annually",
+        "features": [
+          "Bi-annual inspection",
+          "10% off repairs"
+        ],
+        "ctaText": "Get Started"
+      },
+      {
+        "name": "Pro",
+        "price": "$29/mo",
+        "billingPeriod": "monthly",
+        "features": [
+          "Monthly check-in",
+          "20% off repairs",
+          "24/7 priority"
+        ],
+        "ctaText": "Get Started"
+      }
+    ]
+  },
+  "chat": {
+    "greeting": "Hi! How can Chef Chen Sushi help you today?",
+    "fallbackMessage": "I'll have [Owner Name] text you back. What's your number?"
+  },
+  "blog": {
+    "heading": "Tips & Insights",
+    "postsPerPage": 6,
+    "posts": []
+  },
+  "adminPanel": {
+    "heading": "Chef Chen Sushi Admin"
+  },
+  "seo": {
+    "defaultTitle": "Chef Chen Sushi — Sea Point, Cape Town's Trusted Restaurant",
+    "defaultDescription": "Chef Chen Sushi provides sushi, catering in Sea Point, Cape Town. Call 087 470 0374.",
+    "ogImage": "/og-image.jpg",
+    "siteUrl": "https://neuro-dawit-plc-3454.vercel.app",
+    "localBusiness": {
+      "name": "Chef Chen Sushi",
+      "type": "Restaurant",
+      "telephone": "087 470 0374",
+      "address": {
+        "streetAddress": "2nd Floor, The Point Mall, 76 Regent Road, Sea Point, Cape Town 8005",
+        "addressLocality": "Sea Point, Cape Town",
+        "addressRegion": "",
+        "postalCode": "",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "latitude": 0,
+        "longitude": 0
+      },
+      "openingHours": [
+        "Daily 11:15 – 21:00"
+      ]
+    }
+  }
+}
